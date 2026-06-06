@@ -1,0 +1,9 @@
+# SysInsight-CLI Requirements
+# Core functionality uses only Python standard library
+# Optional dependencies for enhanced features
+
+# Optional: Enhanced terminal UI (fallback to built-in TUI if not installed)
+# rich>=13.0.0
+
+# Optional: Enhanced progress bars and spinners
+# tqdm>=4.65.0
